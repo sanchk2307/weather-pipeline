@@ -1,7 +1,7 @@
 #TODO: Add descriptions
 version: 2
 models:
-  - name: stg_weather
+  - name: mart_city_weather_monthly
     columns:
       - name: city
         description: "City name"
