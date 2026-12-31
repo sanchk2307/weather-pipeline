@@ -1,6 +1,6 @@
 # Weather Analytics Pipeline
 
-A production-style ETL pipeline that ingests weather data for French cities, transforms it through a medallion architecture, validates data quality and orchestrates everything with Apache Airflow.
+A production-style ELT pipeline that ingests weather data for French cities, transforms it through a medallion architecture, validates data quality and orchestrates everything with Apache Airflow.
 
 ## Architecture
 
